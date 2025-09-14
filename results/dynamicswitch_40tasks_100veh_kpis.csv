@@ -1,0 +1,31 @@
+Packet Size is: 512
+NodeId,ACT_ms,AET_ms,ACOT_ms,TCR,PSC
+9,655.941,159.159,475.22,0.7,ProfileSwitches: 0
+88,657.22,141.95,478.411,0.875,ProfileSwitches: 0
+55,663.799,160.942,477.565,0.7,ProfileSwitches: 1
+34,1390.64,1068.46,298.818,0.675,ProfileSwitches: 0
+19,668.247,178.151,477.867,0.875,ProfileSwitches: 0
+35,1084.73,703.732,373.676,0.7,ProfileSwitches: 2
+38,659.366,156.732,476.549,0.9,ProfileSwitches: 1
+54,1207.75,850.754,344.692,0.9,ProfileSwitches: 0
+24,656.646,151.99,477.184,0.925,ProfileSwitches: 1
+64,1151.28,788.323,358.251,0.825,ProfileSwitches: 0
+62,658.66,169.961,474.944,0.975,ProfileSwitches: 0
+100,670.55,168.184,478.107,0.925,ProfileSwitches: 1
+27,654.373,133.771,477.581,0.925,ProfileSwitches: 0
+93,654.32,136.377,473.274,1,ProfileSwitches: 0
+89,655.387,164.979,472.958,0.925,ProfileSwitches: 0
+91,683.583,198.949,477.139,0.8,ProfileSwitches: 0
+46,677.24,182.605,474.945,0.975,ProfileSwitches: 0
+33,657.621,144.942,474.177,0.9,ProfileSwitches: 0
+0,808.907,351.462,442.31,0.725,ProfileSwitches: 0
+42,678.935,197.03,472.536,0.925,ProfileSwitches: 0
+104,655.452,150.917,476.459,0.975,ProfileSwitches: 1
+42,678.935,197.03,472.536,0.925,ProfileSwitches: 0
+7,654.361,143.892,477.035,0.925,ProfileSwitches: 0
+60,674.627,182.328,477.978,0.825,ProfileSwitches: 0
+1,668.161,184.598,477.712,0.825,ProfileSwitches: 0
+37,670.383,171.313,475.153,0.95,ProfileSwitches: 0
+82,660.303,145.338,475.58,0.875,ProfileSwitches: 1
+103,657.11,144.846,478.233,0.725,ProfileSwitches: 1
+68,654.344,139.567,477.091,0.9,ProfileSwitches: 0

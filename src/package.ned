@@ -1,0 +1,3 @@
+package toyexample;
+
+@license(LGPL);

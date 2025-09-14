@@ -1,0 +1,4 @@
+#!/bin/sh
+cd `dirname $0`
+../src/toyexample -n .:../src $*
+# for shared lib, use: opp_run -l ../src/toyexample -n .:../src $*

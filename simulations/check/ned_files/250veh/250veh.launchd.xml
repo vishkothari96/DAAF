@@ -1,0 +1,5 @@
+<launch>
+    <copy file="check.net.xml" />
+    <copy file="250veh.rou.xml" />
+    <copy file="simulation.sumocfg" type="config" />
+</launch>

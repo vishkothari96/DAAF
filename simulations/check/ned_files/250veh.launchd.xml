@@ -1,0 +1,6 @@
+<launch>
+    <copy file="check.net.xml" />
+    <copy file="250veh.rou.xml" />
+    <copy file="custom_vtype.add.xml" />
+    <copy file="250vehsimulationsumo.cfg" type="config" />
+</launch>

@@ -1,0 +1,16 @@
+<launch>
+    <copy file="map2.net.xml" />
+    <copy file="map2.rou.xml" />
+    <copy file="custom_vtype.add.xml" />
+    <copy file="simulation2.sumocfg" type="config" />
+    
+     <client>
+        <sumo>
+        	<gui_only value="false"/>
+            <cmd value="/usr/local/bin/sumo" />
+            <arg value="--start"/>
+            <arg value="-c"/>
+			<arg value="simulation2.sumocfg"/>
+        </sumo>
+    </client>
+</launch>
